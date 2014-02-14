@@ -1,0 +1,37 @@
+開発ツールをインストール
+<pre><notextile>
+$ sudo yum groupinstall "Development Tools"
+</notextile></pre>
+
+EPELリポジトリを追加
+<pre><notextile>
+$ sudo wget http://ftp-srv2.kddilabs.jp/Linux/distributions/fedora/epel/6/x86_64/epel-release-6-8.noarch.rpm
+$ sudo rpm -Uvh epel-release-6-8.noarch.rpm
+</notextile></pre>
+
+ライブラリのインストール
+<pre><notextile>
+$ sudo yum install zlib-devel openssl-devel curl-devel readline-devel httpd-devel mysql-devel libxslt-devel libxml2-devel ImageMagick-devel
+$ sudo yum --enablerepo=epel install libyaml-devel
+</notextile></pre>
+
+ライブラリを最新化
+<pre><notextile>
+$ sudo yum update
+</notextile></pre>
+
+ruby-1.9.3をインストール
+<pre><notextile>
+$ wget http://cache.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p484.tar.gz
+$ tar zxf ruby-1.9.3-p484.tar.gz
+$ cd ruby-1.9.3-p484
+$ ./configure
+$ make
+$ sudo make install
+</notextile></pre>
+
+bundlerをインストール
+<pre><notextile>
+$ sudo gem update --system
+$ sudo gem install bundler
+</notextile></pre>
