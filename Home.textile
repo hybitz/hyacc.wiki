@@ -5,6 +5,7 @@
 ** ソースを取得
 <pre><notextile>
 $ git clone [https://github.com/hybitz/hyacc.git または git@github.com:hybitz/hyacc.git]
+$ cd hyacc
 </notextile></pre>
 ** DBの初期化
 <pre><notextile>
