@@ -18,4 +18,4 @@ $ rake db:reset
 <pre><notextile>
 $ rails s
 </notextile></pre>
-ブラウザから "http://localhost:3000":http://localhost:3000 にアクセス
+ブラウザから "http://localhost:3000":http://localhost:3000 にアクセスして動作を確認します。
