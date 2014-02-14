@@ -1,3 +1,18 @@
 環境構築手順
-# [[Rubyのインストール]]
 # [[Memcachedのインストール]]
+# [[Rubyのインストール]]
+# Hyaccの設定
+** ソースを取得
+<pre><notextile>
+$ git clone [https://github.com/hybitz/hyacc.git または git@github.com:hybitz/hyacc.git]
+</notextile></pre>
+** DBの初期化
+<pre><notextile>
+$ rake dad:db:create
+$ rake db:reset
+</notextile></pre>
+** 起動
+<pre><notextile>
+$ rails s
+</notextile></pre>
+ブラウザから "http://localhost:3000":http://localhost:3000 にアクセス
