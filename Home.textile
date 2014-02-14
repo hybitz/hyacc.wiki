@@ -6,6 +6,7 @@
 <pre><notextile>
 $ git clone [https://github.com/hybitz/hyacc.git または git@github.com:hybitz/hyacc.git]
 $ cd hyacc
+$ sudo bundle install
 </notextile></pre>
 ** DBの初期化
 <pre><notextile>
