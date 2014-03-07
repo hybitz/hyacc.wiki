@@ -22,7 +22,7 @@ $ sudo yum update
 
 ruby-2.0.0をインストール
 <pre><notextile>
-$ wget http://cache.ruby-lang.org/pub/ruby/1.9/ruby-2.0.0-p451.tar.gz
+$ http://cache.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p451.tar.gz
 $ tar zxf ruby-2.0.0-p451.tar.gz
 $ cd ruby-2.0.0-p451
 $ ./configure
