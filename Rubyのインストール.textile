@@ -22,9 +22,9 @@ $ sudo yum update
 
 ruby-1.9.3をインストール
 <pre><notextile>
-$ wget http://cache.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p484.tar.gz
-$ tar zxf ruby-1.9.3-p484.tar.gz
-$ cd ruby-1.9.3-p484
+$ wget http://cache.ruby-lang.org/pub/ruby/1.9/ruby-2.0.0-p451.tar.gz
+$ tar zxf ruby-2.0.0-p451.tar.gz
+$ cd ruby-2.0.0-p451
 $ ./configure
 $ make
 $ sudo make install
