@@ -11,7 +11,7 @@ $ sudo rpm -Uvh epel-release-6-8.noarch.rpm
 
 ライブラリのインストール
 <pre><notextile>
-$ sudo yum install zlib-devel openssl-devel curl-devel readline-devel httpd-devel mysql-devel libxslt-devel libxml2-devel ImageMagick-devel
+$ sudo yum install zlib-devel openssl-devel curl-devel readline-devel mysql-devel libxslt-devel libxml2-devel ImageMagick-devel
 $ sudo yum --enablerepo=epel install libyaml-devel nodejs
 </notextile></pre>
 
