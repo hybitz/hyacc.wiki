@@ -9,7 +9,7 @@ $ sudo wget http://ftp-srv2.kddilabs.jp/Linux/distributions/fedora/epel/6/x86_64
 $ sudo rpm -Uvh epel-release-6-8.noarch.rpm
 </notextile></pre>
 
-ライブラリのインストール
+ライブラリをインストール
 <pre><notextile>
 $ sudo yum install zlib-devel openssl-devel curl-devel readline-devel mysql-devel libxslt-devel libxml2-devel ImageMagick-devel
 $ sudo yum --enablerepo=epel install libyaml-devel nodejs
