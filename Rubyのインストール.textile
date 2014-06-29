@@ -25,7 +25,7 @@ ruby-2.0.0をインストール
 $ wget http://cache.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p481.tar.gz
 $ tar zxf ruby-2.0.0-p481.tar.gz
 $ cd ruby-2.0.0-p481
-$ ./configure
+$ ./configure --disable-install-rdoc
 $ make
 $ sudo make install
 </notextile></pre>
