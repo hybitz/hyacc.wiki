@@ -22,9 +22,9 @@ $ sudo yum update
 
 ruby-2.0.0をインストール
 <pre><notextile>
-$ wget http://cache.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p481.tar.gz
-$ tar zxf ruby-2.0.0-p481.tar.gz
-$ cd ruby-2.0.0-p481
+$ wget http://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.2.tar.gz
+$ tar zxf ruby-2.1.2.tar.gz
+$ cd ruby-2.1.2
 $ ./configure --disable-install-rdoc
 $ make
 $ sudo make install
