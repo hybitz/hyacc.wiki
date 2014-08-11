@@ -1,6 +1,6 @@
-* インストール
+### インストール
 
- * CentOS 6
+* CentOS 6
 <pre><notextile>
 $ sudo yum install mysql mysql-server
 $ sudo chkconfig mysqld on
@@ -8,7 +8,7 @@ $ sudo /etc/init.d/mysqld start
 $ sudo mysql_secure_installation
 </notextile></pre>
 
- * CentOS 7
+* CentOS 7
 <pre><notextile>
 $ sudo yum install mariadb mariadb-server
 $ sudo systemctl enable mariadb
@@ -16,11 +16,26 @@ $ sudo systemctl start mariadb
 $ sudo mysql_secure_installation
 </notextile></pre>
 
-* 設定
+### 設定
+
+* CentOS 6
+<pre><notextile>
+$ sudo /etc/my.cnf
+</notextile></pre>
+ * <pre>
+[mysqld]
+character-set-server = utf8 # 追記
+</pre>
+ * <pre>
+[mysql]
+default-character-set = utf8 # 追記
+</pre>
+
+* CentOS 7
 <pre>
 $ sudo /etc/my.cnf
 </pre>
- * <pre>
+  * <pre>
 [mysqld]
 character-set-server = utf8 # 追記
 </pre>
