@@ -1,6 +1,7 @@
 開発ツールをインストール
 <pre><notextile>
 $ sudo yum groupinstall "Development Tools"
+$ sudo yum groupinstall "Japanese Support"
 </notextile></pre>
 
 EPELリポジトリを追加
