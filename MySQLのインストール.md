@@ -20,7 +20,7 @@ $ sudo mysql_secure_installation
 
 * CentOS 6
 <pre><notextile>
-$ sudo /etc/my.cnf
+$ sudo vi /etc/my.cnf
 </notextile></pre>
  * <pre>
 [mysqld]
@@ -33,7 +33,7 @@ default-character-set = utf8 # 追記
 
 * CentOS 7
 <pre>
-$ sudo /etc/my.cnf
+$ sudo vi /etc/my.cnf
 </pre>
   * <pre>
 [mysqld]
