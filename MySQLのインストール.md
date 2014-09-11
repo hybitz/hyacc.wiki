@@ -30,6 +30,9 @@ character-set-server = utf8 # 追記
 [mysql]
 default-character-set = utf8 # 追記
 </pre>
+* <pre><notextile>
+$ sudo /etc/init.d/mysqld restart
+</notextile></pre>
 
 * CentOS 7
 <pre>
@@ -43,3 +46,6 @@ character-set-server = utf8 # 追記
 [client]
 default-character-set = utf8 # 追記
 </pre>
+* <pre><notextile>
+$ sudo systemctl restart mariadb
+</notextile></pre>
