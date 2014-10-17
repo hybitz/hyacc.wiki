@@ -2,6 +2,7 @@
 <pre><notextile>
 $ sudo yum groupinstall "Development Tools"
 $ sudo yum groupinstall "Japanese Support"
+$ sudo yum update
 </notextile></pre>
 
 EPELリポジトリを追加
@@ -30,11 +31,6 @@ $ sudo yum --enablerepo=epel install libyaml-devel nodejs
 <pre><notextile>
 $ sudo yum install zlib-devel openssl-devel libcurl-devel readline-devel mariadb-devel libffi-devel libxslt-devel libxml2-devel libyaml-devel ImageMagick-devel
 $ sudo yum --enablerepo=epel install nodejs
-</notextile></pre>
-
-ライブラリを最新化
-<pre><notextile>
-$ sudo yum update
 </notextile></pre>
 
 Rubyをインストール
