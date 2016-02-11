@@ -3,6 +3,7 @@
 $ sudo yum groupinstall "Development Tools"
 $ sudo yum groupinstall "Japanese Support"
 $ sudo yum install epel-release
+$ sudo yum install nodejs tar wget
 $ sudo yum update
 </notextile></pre>
 
@@ -10,7 +11,7 @@ $ sudo yum update
 
 * CentOS 6
 <pre><notextile>
-$ sudo yum install zlib-devel openssl-devel curl-devel readline-devel sqlite-devel mysql-devel libffi-devel libxslt-devel libxml2-devel libyaml-devel ImageMagick-devel nodejs
+$ sudo yum install zlib-devel openssl-devel curl-devel readline-devel sqlite-devel mysql-devel libffi-devel libxslt-devel libxml2-devel libyaml-devel ImageMagick-devel
 </notextile></pre>
 
 * CentOS 7
