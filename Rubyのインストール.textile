@@ -21,9 +21,9 @@ $ sudo yum install zlib-devel openssl-devel libcurl-devel readline-devel sqlite-
 
 Rubyをインストール
 <pre><notextile>
-$ wget https://cache.ruby-lang.org/pub/ruby/2.3/ruby-2.3.1.tar.gz
-$ tar zxf ruby-2.3.1.tar.gz
-$ cd ruby-2.3.1
+$ wget https://cache.ruby-lang.org/pub/ruby/2.3/ruby-2.3.2.tar.gz
+$ tar zxf ruby-2.3.2.tar.gz
+$ cd ruby-2.3.2
 $ ./configure --disable-install-rdoc
 $ make
 $ sudo make install
