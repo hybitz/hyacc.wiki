@@ -31,6 +31,6 @@ $ cd ruby-2.3.3
 $ ./configure --disable-install-rdoc
 $ make
 $ sudo make install
-$ sudo gem update --system
-$ sudo gem install bundler
+$ sudo gem update -N --system
+$ sudo gem install -N bundler
 </notextile></pre>
