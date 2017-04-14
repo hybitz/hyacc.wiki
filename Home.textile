@@ -1,15 +1,18 @@
 環境構築手順
 # CentOS 6 または 7 を用意
 # [[Rubyのインストール]]
-# [[MySQLのインストール]]
-# [[Memcachedのインストール]]
-# [[Redisのインストール]]
-# Hyaccの設定
+# Hyaccのインストール
 ** ソースを取得
 <pre><notextile>
 $ git clone [https://github.com/hybitz/hyacc.git または git@github.com:hybitz/hyacc.git]
 $ cd hyacc
 $ bundle install
+</notextile></pre>
+** 各種ミドルウェアのインストール
+<pre><notextile>
+$ rake dad:mysql:install
+$ rake dad:memcached:install
+$ rake dad:redis:install
 </notextile></pre>
 ** DBの初期化
 <pre><notextile>
