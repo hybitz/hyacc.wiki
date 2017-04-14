@@ -1,9 +1,9 @@
 環境構築手順
 # CentOS 6.7 または 7 を用意
+# [[Rubyのインストール]]
 # [[MySQLのインストール]]
 # [[Memcachedのインストール]]
 # [[Redisのインストール]]
-# [[Rubyのインストール]]
 # Hyaccの設定
 ** ソースを取得
 <pre><notextile>
