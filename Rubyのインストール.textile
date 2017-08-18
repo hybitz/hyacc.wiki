@@ -2,7 +2,7 @@
 <pre><notextile>
 $ sudo yum groupinstall "Development Tools"
 $ sudo yum install epel-release
-$ sudo yum install nodejs tar wget
+$ sudo yum install graphviz nodejs tar wget
 </notextile></pre>
 
 ライブラリをインストール
