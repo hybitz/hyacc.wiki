@@ -6,7 +6,6 @@ $ sudo yum install nodejs tar wget
 </notextile></pre>
 
 ライブラリをインストール
-
 <pre><notextile>
 $ sudo yum install zlib-devel openssl-devel libcurl-devel readline-devel sqlite-devel mariadb-devel libffi-devel libxslt-devel libxml2-devel libyaml-devel ImageMagick-devel
 </notextile></pre>
