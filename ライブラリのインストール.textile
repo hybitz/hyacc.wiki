@@ -1,7 +1,7 @@
 開発ツールをインストール
 <pre><notextile>
 $ sudo yum groupinstall "Development Tools"
-$ sudo yum install epel-release
+$ curl --silent --location https://rpm.nodesource.com/setup_6.x | sudo bash -
 $ sudo yum install graphviz nodejs tar wget
 </notextile></pre>
 
