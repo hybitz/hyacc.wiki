@@ -17,9 +17,9 @@ $ sudo yum update
 
 Rubyをインストール
 <pre><notextile>
-$ wget https://cache.ruby-lang.org/pub/ruby/2.3/ruby-2.3.4.tar.gz
-$ tar zxf ruby-2.3.4.tar.gz
-$ cd ruby-2.3.4
+$ wget https://cache.ruby-lang.org/pub/ruby/2.4/ruby-2.4.2.tar.gz
+$ tar zxf ruby-2.4.2.tar.gz
+$ cd ruby-2.4.2
 $ ./configure --disable-install-rdoc
 $ make
 $ sudo make install
