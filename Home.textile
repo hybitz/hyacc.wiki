@@ -19,6 +19,10 @@ $ rake dad:redis:install
 $ rake dad:db:create
 $ rake db:reset
 </notextile></pre>
+** テスト
+<pre><notextile>
+$ rails test
+</notextile></pre>
 ** 起動
 <pre><notextile>
 $ rails s
