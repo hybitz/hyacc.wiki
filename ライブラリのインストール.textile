@@ -25,5 +25,4 @@ $ make
 $ sudo make install
 $ cd ..
 $ sudo gem update -N --system
-$ sudo gem install -N bundler
 </notextile></pre>
