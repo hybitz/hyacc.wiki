@@ -17,12 +17,12 @@ $ sudo yum update
 
 Rubyをインストール
 <pre><notextile>
-$ wget https://cache.ruby-lang.org/pub/ruby/2.4/ruby-2.4.3.tar.gz
-$ tar zxf ruby-2.4.3.tar.gz
-$ cd ruby-2.4.3
+$ wget https://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.0.tar.gz
+$ tar zxf ruby-2.5.0.tar.gz
+$ pushd ruby-2.5.0
 $ ./configure --disable-install-rdoc
 $ make
 $ sudo make install
-$ cd ..
+$ popd
 $ sudo gem update -N --system
 </notextile></pre>
