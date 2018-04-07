@@ -17,9 +17,9 @@ $ sudo yum update
 
 Rubyをインストール
 <pre><notextile>
-$ wget https://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.0.tar.gz
-$ tar zxf ruby-2.5.0.tar.gz
-$ pushd ruby-2.5.0
+$ wget https://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.1.tar.gz
+$ tar zxf ruby-2.5.1.tar.gz
+$ pushd ruby-2.5.1
 $ ./configure --disable-install-rdoc
 $ make
 $ sudo make install
