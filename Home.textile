@@ -5,9 +5,15 @@
 （ユーザで）$ su
 （ルートで）# echo "$USER ALL=(ALL) NOPASSWD: ALL" > /etc/sudoers.d/$USER
 </notextile></pre>
-** git をインストール
+** git と wget をインストール
 <pre><notextile>
-$ sudo yum install git
+$ sudo yum install git wget
+</notextile></pre>
+** mitamae をインストール
+<pre><notextile>
+$ wget https://github.com/itamae-kitchen/mitamae/releases/download/v1.5.6/mitamae-x86_64-linux.tar.gz && \
+  tar zxf mitamae-x86_64-linux.tar.gz && \
+  sudo mv mitamae-x86_64-linux /usr/local/bin/mitamae
 </notextile></pre>
 # [[ライブラリのインストール]]
 # Hyaccのインストール
