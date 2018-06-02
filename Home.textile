@@ -13,7 +13,6 @@ $ pushd daddy
 $ bin/dad env ruby
 $ popd
 </notextile></pre>
-# [[ライブラリのインストール]]
 # Hyaccのインストール
 ** ソースを取得
 <pre><notextile>
@@ -30,7 +29,7 @@ $ rake dad:redis:install
 ** DBの初期化
 <pre><notextile>
 $ rake dad:db:create
-$ rake db:reset
+$ rails db:reset
 </notextile></pre>
 ** テスト
 <pre><notextile>
