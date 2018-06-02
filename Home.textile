@@ -1,5 +1,14 @@
 環境構築手順
 # CentOS 7 を用意
+** sudo 権限を付与
+<pre><notextile>
+（ユーザで）$ su
+（ルートで）# echo "$USER ALL=(ALL) NOPASSWD: ALL" > /etc/sudoers.d/$USER
+</notextile></pre>
+** git をインストール
+<pre><notextile>
+$ sudo yum install git
+</notextile></pre>
 # [[ライブラリのインストール]]
 # Hyaccのインストール
 ** ソースを取得
