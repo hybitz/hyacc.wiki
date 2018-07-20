@@ -22,9 +22,7 @@ $ bundle install
 </notextile></pre>
 ** 各種ミドルウェアのインストール
 <pre><notextile>
-$ rake dad:mysql:install
-$ rake dad:memcached:install
-$ rake dad:redis:install
+$ rake dad:setup:all
 </notextile></pre>
 ** DBの初期化
 <pre><notextile>
