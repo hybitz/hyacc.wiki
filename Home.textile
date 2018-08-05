@@ -35,6 +35,6 @@ $ rails test
 </notextile></pre>
 ** 起動
 <pre><notextile>
-$ rails s
+$ sudo systemctl restart nginx
 </notextile></pre>
 ブラウザから "http://localhost":http://localhost にアクセスして動作を確認します。
