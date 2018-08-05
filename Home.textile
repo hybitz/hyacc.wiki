@@ -37,4 +37,4 @@ $ rails test
 <pre><notextile>
 $ rails s
 </notextile></pre>
-ブラウザから "http://localhost:3000":http://localhost:3000 にアクセスして動作を確認します。
+ブラウザから "http://localhost":http://localhost にアクセスして動作を確認します。
