@@ -32,6 +32,8 @@ $ rails db:reset
 ** テスト
 <pre><notextile>
 $ rails test
+$ rake dad:setup:test
+$ rake dad:test
 </notextile></pre>
 ** 起動
 <pre><notextile>
