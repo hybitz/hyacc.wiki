@@ -22,7 +22,7 @@ $ bundle install
 </notextile></pre>
 ** 各種ミドルウェアのインストール
 <pre><notextile>
-$ rake dad:setup:all
+$ rake dad:setup
 </notextile></pre>
 ** DBの初期化
 <pre><notextile>
