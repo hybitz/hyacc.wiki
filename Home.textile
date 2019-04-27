@@ -18,10 +18,10 @@ $ popd
 <pre><notextile>
 $ git clone [https://github.com/hybitz/hyacc.git または git@github.com:hybitz/hyacc.git]
 $ cd hyacc
-$ bundle install
 </notextile></pre>
 ** 各種ミドルウェアのインストール
 <pre><notextile>
+$ bundle install
 $ rake dad:setup
 </notextile></pre>
 ** DBの初期化
